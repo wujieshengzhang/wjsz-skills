@@ -1,0 +1,4 @@
+interface:
+  display_name: "Development Acceptance"
+  short_description: "按改动范围和项目规范选择、执行并记录开发后验收检查"
+  default_prompt: "使用 $development-acceptance 按本次改动选择并执行必要的验收检查，汇报结果和验证缺口。"
