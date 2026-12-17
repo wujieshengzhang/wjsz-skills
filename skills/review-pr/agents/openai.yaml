@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub PR 审查与合并"
+  short_description: "批量审查 GitHub PR，自动修复 P2、处理冲突并合并通过验证的变更"
+  default_prompt: "用 $review-pr 审查当前仓库的开放 PR，自动修复 P2、解决明确的冲突并合并验证通过的 PR，暂缓有破坏性变更或 P0、P1 问题的 PR，给我中文本地报告。"
