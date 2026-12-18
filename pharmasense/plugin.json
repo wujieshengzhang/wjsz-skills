@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pharmasense",
+  "version": "0.1.0",
+  "description": "为 PharmSense 发现药企官网，核对已有数据源，配置并验证抓取规则草稿。",
+  "homepage": "https://github.com/wujieshengzhang/wjsz-skills/tree/main/pharmasense",
+  "repository": "https://github.com/wujieshengzhang/wjsz-skills",
+  "keywords": ["pharmsense", "biopharma", "data-sources"]
+}
