@@ -1,0 +1,4 @@
+interface:
+  display_name: "PharmSense 抓取规则工作台"
+  short_description: "分析药企数据源和真实分页，配置并验证正文、会议材料与管线草稿"
+  default_prompt: "使用 $pharm-sense-crawl-rules 在 PharmSense 工作台接入我提供的数据源，验证真实翻页和提取结果，保存草稿并列出未覆盖内容。"

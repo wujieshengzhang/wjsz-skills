@@ -1,0 +1,4 @@
+interface:
+  display_name: "PharmSense 药企官网发现"
+  short_description: "实时查找全球头部药企官网，对照历史清单和正式站规则筛出新来源"
+  default_prompt: "用 $pharm-sense-source-discovery 刷新全球药企名单，核对正式站规则和历史记录，只给我最新一批未建规则的新公司及官网。"
